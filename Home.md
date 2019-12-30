@@ -3,3 +3,6 @@ This eslint plugins is meant to enforce a set of rules regarding a project's str
 
 ## Benifits
 The structure's philosophy discussed can be summarized by being one where developers can draw a **clear mental image** of the project's structure and where developers can easily join the project.
+
+## Start
+[The 'src' Folder](https://github.com/welldone-software/eslint-plugin-welldone/wiki/1.-The-'src'-Dir)
