@@ -1,8 +1,10 @@
+## Strategy
 We apply the "divide and conquer" strategy, splitting a bigger problem into a set of smaller ones.
 Our goal is to create self contained and autonomous chunks of code, easily movable, and locatable.
 
 We also want it to be simple, yet dynamic and scalable to ensure we have a total control of the level of details and complexity of each chunk according to the project's needs at any time in it's progress. 
 
+## Key Concepts
 * Visibility and Readability
   * Code is read more then written
   * Birds eye view at any level
