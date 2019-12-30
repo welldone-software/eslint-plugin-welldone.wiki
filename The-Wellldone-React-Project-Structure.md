@@ -1,4 +1,6 @@
-At the root of project you will find some scripts and configurations files. These files are global to the project and control how the project is built, tested, linted etc. In general you execute project development and build commands at this level e.g npm/yarn start or npm run/yarn test:watch.
+At the root of project you will find some scripts and configurations files. These files are global to the project and control how the project is built, tested, linted etc.
+
+In general you execute project development and build commands at this level e.g `npm`/`yarn` `start`, `test`, `test:watch`, or `build`
 
 ```
 webpack.config.js
