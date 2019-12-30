@@ -1,1 +1,1 @@
-(Welldone Software)[https://welldone.software/]
+[Welldone Software](https://welldone.software/)
